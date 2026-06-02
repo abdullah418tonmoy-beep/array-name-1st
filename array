@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    int age[10] = {12,32,342,23,423};
+    age[5] = 35;
+    age[6] = 123;
+
+  printf("%d", age[6]);
+    return 0;
+}
